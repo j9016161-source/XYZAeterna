@@ -1,0 +1,21 @@
+{
+    "name": "@aeterna/validation",
+    "version": "0.0.1",
+    "private": true,
+    "main": "./src/index.ts",
+    "types": "./src/index.ts",
+    "scripts": {
+        "build": "tsc",
+        "lint": "eslint .",
+        "dev": "tsc --watch"
+    },
+    "dependencies": {
+        "@aeterna/geometry": "workspace:*",
+        "@aeterna/quality-gate": "workspace:*",
+        "@aeterna/cloud-analysis": "workspace:*"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0"
+    }
+}
